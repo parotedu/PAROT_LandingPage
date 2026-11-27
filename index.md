@@ -1,80 +1,82 @@
-# PAROT
-Innovating the Future
+# PAROT - Fly With Us
+Official Slogan: **Fly With Us**
 
 ## Transforming Vision into Digital Reality
-A cutting-edge Software Company redefining technology through pioneering solutions in AI, IoT, and Business Software.
+Smart digital services, business solutions, and inspiring experiences built to move you forward.
+
+---
+
+## Live & Featured Services
+
+### 1. P-Near `[NEW • LIVE]`
+- **Category:** Private Location Sharing
+- **URL:** [https://near.parotcorp.com](https://near.parotcorp.com)
+- **Overview:** Share your live location securely via a temporary link—zero sign-up required.
+
+### 2. Nova `[LIVE]`
+- **Category:** High-Speed Sharing
+- **URL:** [https://nova.parotcorp.com](https://nova.parotcorp.com)
+- **Overview:** Send photos, videos & large folders between devices at full speed without quality loss.
+
+### 3. Holy Quran Platform (منصة القرآن الكريم) `[LIVE]`
+- **Category:** Quran & Media Studio (Web & Android App v2.0)
+- **URL:** [https://quran.parotcorp.com](https://quran.parotcorp.com)
+- **Overview:** Enjoy 49+ renowned reciters, Uthmani Mushaf, Qibla compass, and an easy Reels creator.
+
+### 4. ZoDev `[NEW • LIVE]`
+- **Category:** 21 Smart Business Tools
+- **URL:** [https://zodev.parotcorp.com](https://zodev.parotcorp.com)
+- **Overview:** 21 ready utilities that speed up Zoho workflows, prevent errors, and protect client data.
+
+### 5. P-Short `[LIVE]`
+- **Category:** Fast & Private Links
+- **URL:** [https://short.parotcorp.com](https://short.parotcorp.com)
+- **Overview:** Create clean short links and print-ready QR codes in one click with zero tracking.
+
+### 6. Nexus Academy `[BRAND • LIVE]`
+- **Category:** Career-Ready Tech Academy Brand
+- **URL:** [https://nexus.parotcorp.com](https://nexus.parotcorp.com)
+- **Overview:** Official PAROT brand preparing confident engineers via practical projects and mentorship.
+
+---
+
+## Coming Soon
+- **3 Upcoming Releases:** Currently in stealth preparation at [https://parotcorp.com/projects.html](https://parotcorp.com/projects.html).
+
+---
+
+## Core Sectors
+- **Digital Platforms & Apps:** High-speed web & mobile experiences designed for effortless growth.
+- **Artificial Intelligence:** Smart workflows and intelligent assistants that save hours daily.
+- **Smart Connected Systems:** Live dashboards linking physical devices to instant control.
+- **Business Solutions (BSS):** Tailored Zoho setups & company operations that scale rapidly.
 
 ---
 
 ## Proven Scale & Reach (Our Impact)
-- **12+ Clients Served:** High-impact organizations and visionary businesses across diverse industries.
-- **3 Countries Active Footprint:** Egypt 🇪🇬, Saudi Arabia 🇸🇦, Kuwait 🇰🇼.
-- **4 Proprietary Platforms & Brands:** Nova, Short, Holy Quran Platform, and Nexus Academy.
-- **99.9% Infrastructure Reliability:** Enterprise-grade cloud availability and continuous uptime.
+- **12+ Clients Served:** Enterprises, universities & startups.
+- **3 Active Countries:** Egypt, Saudi Arabia, Kuwait.
+- **9+ Services & Brands:** Live services, Nexus & upcoming drops.
+- **99.9% Platform Reliability:** Fast & smooth availability worldwide.
 
 ---
 
 ## Our History
-**From a Vision to an Industry Catalyst.**
-
-We started our journey in 2024 as a university graduation project. What began as a concept rapidly evolved into a movement.
-It originated as an innovative, AI-integrated educational system specifically designed to completely transform the perspective and methodology of learning.
-Today, PAROT stands as a testament to the power of youth, ambition, and advanced technology, delivering sophisticated solutions to a dynamic global market.
-
----
-
-## What We Do: Our Core Sectors
-
-### Software
-Developing robust, scalable, and modern applications tailored to the specific needs of businesses and consumers.
-
-### Artificial Intelligence
-Integrating intelligent machine learning models and AI systems to automate logic and solve complex problems seamlessly.
-
-### Internet of Things (IoT)
-Bridging the physical and digital worlds with interconnected devices that provide real-time data and remote control.
-
-### Business Solutions
-Empowering enterprises with comprehensive ERPs, CRMs, and management tools that streamline operations and increase revenue.
-
----
-
-## Our Ecosystem: Projects & Brands
-
-### 1. Nova
-- **Type:** High-Speed Cross-Device File Transfer Platform
-- **URL:** [https://nova.parotcorp.com](https://nova.parotcorp.com)
-- **Overview:** An ultra-fast, secure cross-device file transfer platform designed for instant local and remote sharing without size limits or compression.
-
-### 2. Short
-- **Type:** Smart Link Management & Analytics
-- **URL:** [https://short.parotcorp.com](https://short.parotcorp.com)
-- **Overview:** Enterprise URL shortening and digital link intelligence with lightning-fast redirects, branded domains, and rich real-time analytics.
-
-### 3. Holy Quran Platform (منصة القرآن الكريم)
-- **Type:** Digital Islamic Tech
-- **URL:** [https://quran.parotcorp.com](https://quran.parotcorp.com)
-- **Overview:** A serene, high-fidelity digital Quran platform featuring acclaimed recitations, interactive search, tafseer, and a clean modern aesthetic.
-
-### 4. Nexus Academy
-- **Type:** Official Educational & Tech Brand
-- **URL:** [https://nexus.parotcorp.com](https://nexus.parotcorp.com)
-- **Overview:** A premier educational and tech training brand preparing future engineers and developers through practical bootcamps and tech masterclasses.
+- **2024 • The Spark:** Started as an acclaimed AI-powered university graduation project for smarter learning.
+- **PAROT Ecosystem:** Grew into a full software house launching fast public tools, Nexus Academy & Zoho suites.
+- **Regional Vision — Fly With Us:** Serving ambitious leaders across Egypt, Saudi Arabia & Kuwait with trusted software.
 
 ---
 
 ## Leadership: Meet the Founders
-
-- **Sohib Khaled** - Chief Executive Officer: Driving the vision and strategic direction of PAROT with a relentless pursuit of innovation.
-- **Ahmed Hassan** - Chief Operating Officer: Ensuring operational excellence and executing business strategies with precision.
-- **Ziad Abouzahra** - Chief Technology Officer: Architecting robust and scalable technology infrastructures to power our forward-thinking products.
+- **Sohib Khaled (صهيب خالد)** — Chief Executive Officer (CEO)
+- **Ahmed Hassan (احمد حسن)** — Chief Operating Officer (COO)
+- **Ziad Abouzahra (زياد ابوزهرة)** — Chief Technology Officer (CTO)
 
 ---
 
 ## Contact Us
+- **Email:** sales@parotcorp.com
+- **Phone & WhatsApp:** +20 155 365 5033
 
-- **Email Address:** sales@parotcorp.com
-- **Phone & WhatsApp:** 0155 365 5033
-
----
-© 2026 PAROT. All rights reserved.
+© 2026 PAROT Corporation. Fly With Us.

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-opacity="0.55" stroke-width="1.8"/>
+  <!-- Pure Winged Open Mushaf Resting on Crossed Rihl (Monoline Royal Gold) -->
+  <path d="M32 30 C27 17.5 18 13.5 9.5 16 L14.5 35.5 C21.5 34 27 36.5 32 40.5 C37 36.5 42.5 34 49.5 35.5 L54.5 16 C46 13.5 37 17.5 32 30 Z M32 30 V40.5 M18.5 51 L32 40.5 L45.5 51"
+    fill="none" stroke="url(#goldGrad)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
